@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Lore Wiki</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500..900&family=Figtree:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#/" id="brand"></a>
+    <nav aria-label="Main">
+      <a href="#/" data-p="home">Home</a>
+      <a href="#/characters" data-p="characters">Characters</a>
+      <a href="#/updates" data-p="updates">Updates</a>
+      <a href="#/about" data-p="about">About</a>
+    </nav>
+    <input id="q" type="search" placeholder="Search  /" aria-label="Search characters" autocomplete="off">
+    <button id="rand" class="pill" type="button">Random</button>
+  </div>
+</header>
+<main id="app"></main>
+<script src="characters.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
