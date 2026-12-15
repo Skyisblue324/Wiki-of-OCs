@@ -30,7 +30,7 @@ input::placeholder{color:var(--muted)}
 
 /* hero */
 .hero{position:relative;isolation:isolate;display:flex;align-items:flex-end;overflow:hidden;width:calc(100% - 32px);max-width:1180px;min-height:min(72vh,620px);margin:6px auto 0;border-radius:32px}
-.hero-img{position:absolute;inset:0;z-index:-2;background:var(--banner-bg) center/cover;animation:rise 1.2s ease both}
+.hero-img{position:absolute;inset:0;z-index:-2;background-color:#17171c;background-image:var(--banner-bg);background-size:cover;background-position:var(--banner-pos,center);background-repeat:no-repeat;animation:rise 1.2s ease both}
 .nobanner .hero-img::before,.nobanner .hero-img::after{content:"";position:absolute;border:2px solid rgba(255,255,255,.1)}
 .nobanner .hero-img::before{width:260px;height:260px;border-radius:50%;right:14%;top:10%}
 .nobanner .hero-img::after{width:120px;height:120px;border-radius:18px;transform:rotate(18deg);right:34%;top:38%}
@@ -396,3 +396,20 @@ html.rising #app{animation:riseOut .7s cubic-bezier(.55,0,.9,.5) both}
 
 /* offscreen animations pause (set by app.js) */
 .is-off,.is-off *,.is-off::before,.is-off::after,.is-off *::before,.is-off *::after{animation-play-state:paused!important}
+
+/* ===== phones & tablets: About page and banner (kept last on purpose) ===== */
+@media(max-width:860px){
+  /* About: one column, photo first and centred, then the text */
+  .about{grid-template-columns:minmax(0,1fr);gap:26px}
+  .about-img{order:-1;width:100%;max-width:300px;margin:0 auto}
+  .about .txt{min-width:0}
+  .about p{font-size:17px;line-height:1.65;max-width:none;margin-top:14px}
+  .about h1.t{margin-bottom:2px}
+  .links .btn{flex:1 1 140px;text-align:center}
+  /* banner photo: shown whole on top of the card, text underneath, so nothing gets cropped or sits on busy art */
+  .hero:not(.nobanner){display:block;min-height:0;background:var(--raise);border:1px solid var(--line)}
+  .hero:not(.nobanner) .hero-img{position:relative;inset:auto;z-index:0;aspect-ratio:16/9;background-image:var(--banner-bg-m,var(--banner-bg))}
+  .hero:not(.nobanner) .hero-img::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(to top,var(--raise),transparent)}
+  .hero:not(.nobanner)::after{display:none}
+  .hero:not(.nobanner) .hero-in{padding:6px 22px 24px;gap:22px}
+}
