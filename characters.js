@@ -274,11 +274,11 @@ const CHARACTERS = [
     summary: "Let's take a mission and aim at the target.",
     sections: [
       {
-        h: "Personality",
-        text: "Gruff, honest about his prices, and never late.",
+        h: "Background",
+        text: "Born with one eye blind, nevertheless she still resilient, agile, and responsible for her duty while retains her professionalism.",
       },
     ],
-    relations: [{ id: "kyle-justus", label: "BF?" }],
+    relations: [{ id: "kyle", label: "BF?" }],
 
     // ===== ALTER EGO EXAMPLE 1: FULL VERSION =====================
     // HOW TO: copy this whole "alter: { ... }" block and paste it
@@ -305,8 +305,8 @@ const CHARACTERS = [
       sections: [
         // replaces ALL sections. Same format as normal sections
         {
-          h: "Personality",
-          text: "You shouldn't have mess with her. She will punch you (ig).",
+          h: "Background",
+          text: "She so denial about her eyepatch, also emotionally unstable (can be wild on some case), at least she still responsible about anything that her cause, right?",
         },
         // { h: "Secret", text: "Nobody knows this is [[bram-ketter]]." },
       ],
@@ -493,14 +493,16 @@ const CHARACTERS = [
    links = optional buttons, e.g. { label: "GitHub", url: "https://github.com/you" } */
 const ABOUT = {
   title: "About me",
-  image: "img/about.png", // any picture. "" = a shapes placeholder
+  image: "img/about.jpg", // any picture. "" = a shapes placeholder
   text: [
     "Hello there, it's me the owner of Skye & Friends.",
     "I have been drawing for about 5 years (since 2022). Skye right now is the not one you see (the originals is looks not that great, I keep it myself first), it has been changed a lot over the time. I'm glad now he and his friends are improved.",
     "I'm hiding their stories by you know not being go viral, just in case when I feel ready to share about their lores!",
+    "Anyways, I'm Machine Learning Practicioner (AI related topics too) also really like to draw as well.",
   ],
   links: [
-    // { label: "GitHub", url: "https://github.com/your-name" },
+    { label: "GitHub", url: "https://github.com/Skyisblue324" },
+    { label: "Instagram", url: "https://www.instagram.com/skyisblueofficial/" },
   ],
 };
 
