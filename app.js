@@ -101,8 +101,10 @@ function renderHome() {
     </div>`;
   const cols = Object.values(CATEGORIES);
   const mix = (c, p) => `color-mix(in srgb,${c} ${p}%,transparent)`;
-  const fallback = `radial-gradient(50% 65% at 14% 28%,${mix(cols[0] || "#555", 42)},transparent),radial-gradient(45% 60% at 86% 14%,${mix(cols[1] || "#444", 38)},transparent),radial-gradient(50% 70% at 68% 96%,${mix(cols[2] || "#666", 30)},transparent),#17171c`;
+  const fallback = `radial-gradient(50% 65% at 14% 28%,${mix(cols[0] || "#555", 42)},transparent),radial-gradient(45% 60% at 86% 14%,${mix(cols[1] || "#444", 38)},transparent),radial-gradient(50% 70% at 68% 96%,${mix(cols[2] || "#666", 30)},transparent)`;
   $("#himg").style.setProperty("--banner-bg", WIKI.banner ? `url("${WIKI.banner}"), ${fallback}` : fallback);
+  if (WIKI.bannerPosition) $("#himg").style.setProperty("--banner-pos", WIKI.bannerPosition); // optional, e.g. "right center"
+  if (WIKI.bannerMobile) $("#himg").style.setProperty("--banner-bg-m", `url("${WIKI.bannerMobile}"), ${fallback}`); // optional phone version
   $("#rand2").onclick = goRandom;
   document.querySelectorAll(".cat").forEach(a => a.onclick = () => { state.cat = a.dataset.f; state.q = ""; $("#q").value = ""; });
 }
